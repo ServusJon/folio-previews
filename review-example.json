@@ -1,0 +1,11 @@
+{
+  "schemaVersion":1,
+  "images":[{
+    "approvedForPublic":false,
+    "rightsBasis":"",
+    "productTitle":"Choose a reviewed plugin",
+    "audioUnit":{"type":0,"subtype":0,"manufacturer":0},
+    "majorVersion":null,
+    "localFile":"Select a real reviewed image; this example is not publishable"
+  }]
+}
