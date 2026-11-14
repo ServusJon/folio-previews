@@ -1,0 +1,168 @@
+# Initial catalog
+
+164 reviewed default interfaces. Preview availability is partial.
+
+- ++bubbler
+- ++delay
+- ++flipper
+- ++pitchdelay
+- Acon DeBleed Drums
+- Acon Remix Drums
+- Addictive Drums 2
+- ADPTR MetricAB
+- Airwindows Consolidated
+- AmpliTube 5
+- Analog Lab V
+- Articulate
+- AUAudioFilePlayer
+- AUBandpass
+- AUDelay
+- AUDistortion
+- AUDynamicsProcessor
+- AUFilter
+- AUGraphicEQ
+- AUHighShelfFilter
+- AUHipass
+- AULowpass
+- AULowShelfFilter
+- AUMultibandCompressor
+- AUNBandEQ
+- AUNetReceive
+- AUNetSend
+- AUParametricEQ
+- AUPeakLimiter
+- AUPitch
+- AURoundTripAAC
+- AUSampler
+- Auto-Tune Pro
+- BLENDEQ
+- BOD
+- BritChannel
+- BritPre
+- BUSTERse
+- bx_digital V3 mix
+- ChowCentaur
+- Console Recall
+- Decimort 2
+- Digitalis
+- DLSMusicDevice
+- DynAssist
+- FET Compressor
+- FetDrive
+- FETish
+- FetSnap
+- Gateway
+- Genome (No MIDI)
+- Harmonics Analog Saturation Processor
+- LALA
+- Lindell 902 De-esser
+- Low Control X
+- M-Leveller
+- Maag EQ4
+- MB MixHead
+- MERICA
+- MidBoss
+- MODO BASS 2
+- MPEQ-1
+- MSX
+- NeuralAmpModeler
+- OTT
+- Oxford Limiter
+- Ozone 11 Clarity
+- Ozone 11 Impact
+- Ozone 11 Match EQ
+- Ozone 11 Stabilizer
+- PluginDoctor
+- RC-20 Retro Color
+- Retro Sta-Level
+- RVox (m)
+- RVox (s)
+- RX 10 Guitar De-noise
+- Saturation Knob
+- Silencer
+- Smash And Grab v2
+- Spectre
+- SplitEQ
+- State Machine Alt Textures
+- Superior Drummer 3
+- Tape
+- TBTECH Cenozoix Compressor
+- Telofi X
+- Temperance Lite
+- The God Particle
+- TILTA
+- TONEX
+- TR5 Suite
+- Trackspacer 2.5
+- Transient Master
+- TREQ
+- Type A
+- UAD 4K Buss Compressor
+- UAD 4K Channel Strip
+- UAD Ampeg SVTVR Classic
+- UAD AMS RMX16
+- UAD AMS RMX16 Expanded
+- UAD bx_masterdesk
+- UAD bx_masterdesk Classic
+- UAD bx_subsynth
+- UAD C-Suite C-Axe
+- UAD C-Suite C-Vox
+- UAD Chandler Limited Curve Bender
+- UAD Diezel Herbert
+- UAD Diezel VH4
+- UAD Eden WT800
+- UAD elysia alpha master
+- UAD elysia alpha mix
+- UAD Empirical Labs FATSO Sr
+- UAD ENGL E646 VS
+- UAD ENGL E765 RT
+- UAD ENGL Savage 120
+- UAD Friedman Buxom Betty
+- UAD Fuchs Overdrive Supreme 50
+- UAD Fuchs Train II
+- UAD Gallien Krueger 800RB
+- UAD Harrison 32C SE
+- UAD Helios Type 69 Legacy
+- UAD Hemisphere Mic Collection
+- UAD Hitsville EQ
+- UAD Hitsville EQ Mastering
+- UAD Little Labs VOG
+- UAD Marshall Plexi Classic
+- UAD MDWEQ5-3B
+- UAD MDWEQ5-5B
+- UAD Moog Multimode Filter
+- UAD Moog Multimode Filter SE
+- UAD Neve 1073 Legacy
+- UAD Neve 1073SE Legacy
+- UAD Neve 1081SE
+- UAD Neve 31102SE
+- UAD Neve 88RS Legacy
+- UAD Precision Delay Mod L
+- UAD Pultec EQP-1A Legacy
+- UAD Shadow Hills Class A Mastering Comp
+- UAD Shadow Hills Mastering Compressor
+- UAD Softube Amp Room Half-Stack
+- UAD Softube Bass Amp Room
+- UAD Softube Bass Amp Room 8x10
+- UAD Softube Metal Amp Room
+- UAD Softube Vintage Amp Room
+- UAD SPL TwinTube
+- UAD SPL Vitalizer MK2-T
+- UAD SSL E Channel Strip
+- UAD SSL E Channel Strip Legacy
+- UAD Suhr PT100
+- UAD Suhr SE100
+- UAD Tonelux Tilt
+- UAD Tonelux Tilt Live
+- UAD Tube-Tech CL 1B
+- UAD Tube-Tech ME 1B
+- UAD Tube-Tech PE 1C
+- UAD UA 1176LN Legacy
+- UAD UA 1176SE Legacy
+- UAD Vertigo VSM-3
+- UnFairchild
+- ValhallaFutureVerb
+- ValhallaPlate
+- ValhallaShimmer
+- ValhallaUberMod
+- Xtressor

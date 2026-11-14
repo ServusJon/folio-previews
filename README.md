@@ -21,6 +21,6 @@ The initial catalog contains164 visually reviewed default interfaces. It is inco
 python3 prepare_catalog.py review.local.json release-files
 ```
 
-Publish `catalog.json` and PNGs as release assets. Filenames are content hashes; entries use exact AU identifiers. The script caps releases at999 images, reserving the1,000th asset for the manifest. Larger collections must be partitioned first. Images are limited to12MiB and1600px. [GitHub release limits](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases).
+Requires Python3 and Pillow. Publish `catalog.json` and PNG/JPEGs as release assets. Filenames are content hashes; entries use exact AU identifiers. The script caps releases at999 images, reserving the1,000th asset for the manifest. Larger collections must be partitioned first. Images are limited to12MiB and1600px. The first cohort uses optimized JPEGs with metadata removed, preserving full1600px previews while reducing download size. [GitHub release limits](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases).
 
 No library databases, mappings, plugin binaries, audio projects, credentials or license-dialog captures belong here.

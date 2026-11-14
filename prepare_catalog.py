@@ -1,6 +1,7 @@
 """Prepare reviewed GitHub Release assets locally. Never connects to GitHub."""
 import argparse,hashlib,json,re,shutil,struct
 from pathlib import Path
+from PIL import Image
 
 def prepare(review_path,out):
     review_path=review_path.resolve(strict=True)
@@ -18,8 +19,11 @@ def prepare(review_path,out):
         path=path.resolve(strict=True)
         if not path.is_file() or not 0<path.stat().st_size<=12*1024*1024:raise ValueError('Unsupported file size')
         data=path.read_bytes()
-        if len(data)<24 or data[:8]!=b'\x89PNG\r\n\x1a\n' or data[12:16]!=b'IHDR':raise ValueError('Expected PNG')
-        width,height=struct.unpack('>II',data[16:24])
+        with Image.open(path) as im:
+            if im.format not in ['PNG','JPEG']:raise ValueError('Expected PNG or JPEG')
+            extension='.png' if im.format=='PNG' else '.jpg'
+            width,height=im.size
+            im.verify()
         if not(100<=width<=1600 and 50<=height<=1600):raise ValueError('Normalize the preview before publication')
         identity=item['audioUnit']
         if set(identity)!={'type','subtype','manufacturer'} or any(type(v)!=int or not 0<v<2**32 for v in identity.values()):raise ValueError('Exact AU identity required')
@@ -30,7 +34,7 @@ def prepare(review_path,out):
         if not title or len(title)>160:raise ValueError('Product title required')
         major=item.get('majorVersion')
         if major is not None and (type(major)!=int or not 0<=major<1000):raise ValueError('Invalid version constraint')
-        digest=hashlib.sha256(data).hexdigest();name=digest+'.png';files[name]=path
+        digest=hashlib.sha256(data).hexdigest();name=digest+extension;files[name]=path
         entries.append({'audioUnit':identity,'productTitle':title,'majorVersion':major,'asset':name,'sha256':digest,'bytes':len(data),'width':width,'height':height})
     out.mkdir(parents=True)
     for name,path in files.items():shutil.copyfile(path,out/name)
