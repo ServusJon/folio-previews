@@ -1,6 +1,6 @@
-# Initial catalog
+# Reviewed catalog
 
-164 reviewed default interfaces. Preview availability is partial.
+Release `previews-2026-12-03` contains 199 exact AU/version entries. See `catalog.json` for identities, checksums and assets.
 
 - ++bubbler
 - ++delay
@@ -11,6 +11,7 @@
 - Addictive Drums 2
 - ADPTR MetricAB
 - Airwindows Consolidated
+- Amp Room
 - AmpliTube 5
 - Analog Lab V
 - Articulate
@@ -41,6 +42,7 @@
 - BritPre
 - BUSTERse
 - bx_digital V3 mix
+- Caldarium
 - ChowCentaur
 - Console Recall
 - Decimort 2
@@ -53,7 +55,13 @@
 - FetSnap
 - Gateway
 - Genome (No MIDI)
+- Ghz Tupe Wow 3
 - Harmonics Analog Saturation Processor
+- Helix Native
+- Helix Stadium Native
+- Honeycomb Bass OD
+- iamReverb
+- JJG Drive
 - LALA
 - Lindell 902 De-esser
 - Low Control X
@@ -61,8 +69,21 @@
 - Maag EQ4
 - MB MixHead
 - MERICA
+- Microwave
 - MidBoss
+- MixWave Benson Chimera
+- MixWave Benson Germanium Boost
+- MixWave Benson Germanium Fuzz
+- MixWave Benson Preamp
+- MixWave Benson Tall Bird
+- MixWave DW Fearn VT-5
+- MixWave DW Fearn VT-7
+- MixWave EHX POG
+- MixWave Hazelrigg VLC
+- MixWave Hazelrigg VNE
+- MixWave Periphery - Spencer Sotelo
 - MODO BASS 2
+- MoodGarden
 - MPEQ-1
 - MSX
 - NeuralAmpModeler
@@ -72,13 +93,21 @@
 - Ozone 11 Impact
 - Ozone 11 Match EQ
 - Ozone 11 Stabilizer
+- Parallelogram
+- PitchNet
 - PluginDoctor
+- Pluto Z
+- PSP MicroWarmer
+- PSP VintageWarmer
+- PSP VintageWarmer2
 - RC-20 Retro Color
 - Retro Sta-Level
 - RVox (m)
 - RVox (s)
 - RX 10 Guitar De-noise
+- Salt
 - Saturation Knob
+- Schmear
 - Silencer
 - Smash And Grab v2
 - Spectre
@@ -160,9 +189,15 @@
 - UAD UA 1176LN Legacy
 - UAD UA 1176SE Legacy
 - UAD Vertigo VSM-3
+- UADx Dream 65 Reverb Amp
+- UADx LA-2A Tube Compressor
+- UADx Ruby 63 Top Boost Amp
+- UADx Sound City Studios
+- UADx Verve Analog Machines Essentials
 - UnFairchild
 - ValhallaFutureVerb
 - ValhallaPlate
 - ValhallaShimmer
 - ValhallaUberMod
+- VocAlign
 - Xtressor

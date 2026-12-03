@@ -3,13 +3,14 @@ import argparse,hashlib,json,re,shutil,struct
 from pathlib import Path
 from PIL import Image
 
-def prepare(review_path,out):
+def prepare(review_path,out,release=None):
     review_path=review_path.resolve(strict=True)
     review=json.loads(review_path.read_text())
     if review.get('schemaVersion')!=1 or not isinstance(review.get('images'),list):raise ValueError('Unsupported review format')
     selected=[i for i in review['images'] if i.get('approvedForPublic') is True]
     if len(selected)>999:raise ValueError('Partition the catalog before exceeding999 images')
     if out.exists():raise ValueError('Use a new output directory; existing exports are preserved')
+    if release is not None and not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,95}',release):raise ValueError('Unsafe release tag')
     entries=[];files={};identities=set()
     for item in selected:
         if not item.get('rightsBasis','').strip():raise ValueError('Record the redistribution basis before publication')
@@ -38,9 +39,11 @@ def prepare(review_path,out):
         entries.append({'audioUnit':identity,'productTitle':title,'majorVersion':major,'asset':name,'sha256':digest,'bytes':len(data),'width':width,'height':height})
     out.mkdir(parents=True)
     for name,path in files.items():shutil.copyfile(path,out/name)
-    (out/'catalog.json').write_text(json.dumps({'schemaVersion':1,'images':entries},indent=2)+'\n')
+    manifest={'schemaVersion':1,'images':entries}
+    if release is not None:manifest['releaseTag']=release
+    (out/'catalog.json').write_text(json.dumps(manifest,indent=2)+'\n')
     return len(entries)
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('review',type=Path);ap.add_argument('out',type=Path);args=ap.parse_args()
-    print(prepare(args.review,args.out),'approved image entries prepared locally; nothing uploaded')
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('review',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--release');args=ap.parse_args()
+    print(prepare(args.review,args.out,args.release),'approved image entries prepared locally; nothing uploaded')
